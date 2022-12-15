@@ -49,7 +49,7 @@ popd
 Review and commit the version changes:
 
 ```
-git add -p .
+git add format-specs examples
 git commit -m "Updates for the ${R1} release"
 ```
 
@@ -100,7 +100,7 @@ popd
 Commit and push these changes:
 
 ```
-git add -p .
+git add format-specs examples
 git commit -m "Develop on ${R2}"
 git push ogc release-v${R1}
 ```
