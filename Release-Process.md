@@ -105,6 +105,8 @@ git commit -m "Develop on ${R2}"
 git push ogc release-v${R1}
 ```
 
-### Merge the release branch
+### Merge the release branch and update the website
 
 Give the pull request for the release branch a final review, and merge it into `main`.
+
+Update the geoparquet.org website by running the [Publish Website workflow](https://github.com/geoparquet/geoparquet.github.io/actions/workflows/publish.yml) for the website repository.  Find the "Run workflow" drop-down, choose the `main` branch, and click the "Run workflow" button.  This will update the website with the latest GeoParquet release.
