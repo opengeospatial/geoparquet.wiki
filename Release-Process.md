@@ -88,7 +88,7 @@ git push ogc v${R1}
 
 ### Monitor jobs and publish the draft GitHub release
 
-Pushing the tag will trigger a [Release workflow](https://github.com/opengeospatial/geoparquet/actions/workflows/release.yml) that will create a draft GitHub release from the tag.  Wait for the workflow jobs to complete and then visit the [draft release](https://github.com/opengeospatial/geoparquet/releases).  Edit the draft and update the changelog with any additional notes and click the "Publish Release" button.
+Pushing the tag will trigger a [Release workflow](https://github.com/opengeospatial/geoparquet/actions/workflows/release.yml) that will create a draft GitHub release from the tag.  Wait for the [Release workflow jobs](https://github.com/opengeospatial/geoparquet/actions?query=workflow%3ARelease) to complete and then visit the [draft release](https://github.com/opengeospatial/geoparquet/releases).  Edit the draft and update the changelog with any additional notes and click the "Publish Release" button.
 
 ### Update version numbers back to the dev version
 
