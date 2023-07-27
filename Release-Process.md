@@ -1,3 +1,15 @@
+## Prerequisites
+
+Because the version number is present in a few places in the sources (schema, example data, example metadata), some additional steps are required when creating a release tag.  The steps are roughly these:
+
+1. create a branch
+2. update version numbers to the release version
+3. create and push the release tag
+4. update version numbers back to the dev version
+5. merge the branch
+
+Updating the version numbers in the example data and example metadata currently require Python and additional Python packages.  These dependencies are managed with [Poetry](https://python-poetry.org/).  Before going through the steps to create a release, you need to have Poetry and the example dependencies installed.  After installing Poetry, you can change into the `scripts` directory and `poetry install` to install the example dependencies.
+
 ## Create a release branch
 
 In order to make these release-related changes, create a branch in your repository clone.  Note that all the examples below use `${R1}` as the target release version (the one being created), `${R0}` as the current dev version, and `${R2}` as the next dev version.  You'll want to use the appropriate version numbers for the release you're working toward.
