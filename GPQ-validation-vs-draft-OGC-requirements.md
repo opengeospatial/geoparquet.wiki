@@ -4,6 +4,7 @@ This page is made to make it easier to compare what's in the OGC official recomm
 |----------|----------|----------|
 |  ✓ geometry columns must be stored using the BYTE_ARRAY parquet type | [requirement 1](https://github.com/opengeospatial/geoparquet/blob/ogc-template/format-specs/requirements/requirement001.adoc) part 1| Geometry columns SHALL be stored using the BYTE_ARRAY parquet type. | 
 | none | [requirement 1](https://github.com/opengeospatial/geoparquet/blob/ogc-template/format-specs/requirements/requirement001.adoc) part 2 | Geometries SHALL be encoded as [Well Known Binary (WKB)](https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry#Well-known_binary). |
+| ✓ all geometry values match the "encoding" metadata | none | none |
 | none | [requirement 2](https://github.com/opengeospatial/geoparquet/blob/ogc-template/format-specs/requirements/requirement002.adoc) part 1 | Geometry columns SHALL be at the root of the schema. |
 |  ✓ geometry columns must not be grouped | [requirement 2](https://github.com/opengeospatial/geoparquet/blob/ogc-template/format-specs/requirements/requirement002.adoc) part 2 | A geometry SHALL NOT be a group field or nested in a group. |
 |  ✓ geometry columns must be required or optional, not repeated | [requirement 3](https://github.com/opengeospatial/geoparquet/blob/ogc-template/format-specs/requirements/requirement003.adoc) part 1 | The repetition for all geometry columns SHALL be “required” (exactly one) or “optional” (zero or one). |
@@ -28,7 +29,6 @@ This page is made to make it easier to compare what's in the OGC official recomm
 | ✓ column metadata must include a valid "encoding" string | none | none |
 | ✓ column metadata must include a "geometry_types" list | none | none |
 | ✓ optional "orientation" must be a valid string | none | none |
-| ✓ all geometry values match the "encoding" metadata | none | none |
 | ✓ all geometry types must be included in the "geometry_types" metadata (if not empty) | none | none |
 
  
