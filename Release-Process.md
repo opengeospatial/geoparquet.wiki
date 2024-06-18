@@ -56,6 +56,9 @@ poetry run python update_example_schemas.py
 popd
 ```
 
+⚠️ Check through the repo to find any other version numbers that might need changing (e.g. in `examples/example_metadata_point.json`).  Update these to match the release version.  After #232 is addressed, this step should go away.
+
+
 ### Create a release pull request
 
 Review and commit the version changes:
@@ -108,6 +111,8 @@ poetry run python generate_example.py
 poetry run python update_example_schemas.py
 popd
 ```
+
+⚠️ Check through the repo to find any other version numbers that might need changing (e.g. in `examples/example_metadata_point.json`).  Update these to match the dev version.  After #232 is addressed, this step should go away.
 
 Commit and push these changes:
 
